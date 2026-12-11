@@ -1,0 +1,12 @@
+# Customer data from the Google Form - never upload
+data/
+
+# Secrets
+.env
+
+# Local Python environment and Python's own cache files
+.venv/
+__pycache__/
+
+# macOS clutter
+.DS_Store
